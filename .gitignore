@@ -1,0 +1,8 @@
+*.asv
+*.m~
+*.autosave
+*.slxc
+slprj/
+codegen/
+*.log
+.DS_Store
